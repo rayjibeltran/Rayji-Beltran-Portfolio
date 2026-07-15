@@ -1,0 +1,226 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #ffa9c0;
+    font-family: 'Fredoka', sans-serif;
+    overflow: hidden;
+}
+/* DESKTOP */
+.desktop{
+    width: 2000px;
+    height: 750px;
+    display: flex;
+    gap: 60px;
+    padding: 40px;
+    position: relative;
+    background: 
+    linear-gradient(
+        to bottom,
+        #ffa9c0 0%,
+        #ffa9c0 85%,
+        #97ce5f 85%,
+        #97ce5f 100%
+    );
+    border-radius: 15px;
+}
+
+
+/* ICONS */
+.desktop-icons{
+    display: grid;
+    grid-template-columns: repeat(2, 150px);
+    gap: 125px;
+    align-content: start;
+}
+.icon{
+    text-align: center;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.icon:hover{
+    transform: translateY(-5px);
+}
+.icon img{
+    width: 175px;
+    height: 175px;
+    object-fit: contain;
+}
+.icon span{
+    display: block;
+    margin-top: 8px;
+    font-size: 14px;
+    color: #333;
+    font-weight: 500;
+}
+/* WINDOW AREA */
+.window-area{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/* WINDOWS */
+.window{
+    width: 700px;
+    height: 500px;
+    background: #fffdf2;
+    border: 3px solid #333;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 6px 6px 0px #333;
+}
+/* HEADER */
+.window-header{
+    height: 45px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 15px;
+    background: #f4dce3;
+    border-bottom: 3px solid #ddd;
+    font-family: 'Tiny5', monospace;
+    font-size: 14px;
+}
+/* CIRCLES */
+.window-controls{
+    display: flex;
+    gap: 8px;
+}
+.circle{
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+.red{
+    background: #ff5f56;
+}
+.yellow{
+    background: #fdcd64;
+}
+.green{
+    background: #94fb50;
+}
+/* CONTENT */
+.window-body{
+    padding: 20px;
+    text-align: center;
+}
+/* PROFILE */
+.profile{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+    border: 3px solid #333;
+}
+/* HEADING */
+.window-body h1{
+    font-size: 3rem;
+    color: #333;
+    margin-bottom: 15px;
+}
+.window-body h2{
+    font-size: 1.25rem;
+    color: #333;
+    margin-bottom: 20px;
+}
+.window-body p{
+    font-size: 1rem;
+    color: #555;
+    line-height: 1.8;
+}
+/* BUTTONS */
+.hero-btn{
+    display: flex;
+    margin-top: 25px;
+    gap: 15px;
+    justify-content: center;
+}
+.hero-btn a{
+    text-decoration: none;
+    background: #efde6c;
+    color: #333;
+    padding: 12px 24px;
+    border: 2px solid #333;
+    border-radius: 8px;
+    transition: 2s;
+    font-weight: 500;
+}
+.hero-btn a:hover{
+    transform: translateY(-3px);
+}
+/* LINKS */
+.window-body a{
+    color: #efde6c;
+    text-decoration: none;
+    font-weight: 500;
+}
+/* HIDDEN WINDOWS */
+.hidden{
+    display: none;
+}
+/* RESPONSIVE */
+@media (max-width: 1000px) {
+    .desktop{
+        width: 90%;
+        height: auto;
+        flex-direction: column;
+        gap: 20px;
+    }
+    .desktop-icons{
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    .window{
+        width: 100%;
+        height: auto;
+    }
+}
+.resume-link{
+    display: inline-block;
+    font-size: 35px;
+    font-weight: 700;
+    justify-content: center;
+    align-items: center;
+    height: 400px;
+    text-decoration: none;
+    color: #333 !important;
+    background: #efde6c;
+    padding: 12px 24px;
+    border: 2px solid #333;
+    border-radius: 12px;
+    margin-top: 40px;
+}
+.resume-link:hover{
+    transform: scale(1.1);
+}
+#contact .window-body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 400px;
+    text-align: center;
+}
+#contact .window-body p{
+    font-size: 30px;
+    margin: 12px 0;
+}
+#contact a{
+    color: #333 !important;
+    text-decoration: none;
+    font-weight: 500;
+}
+#contact a:hover{
+    color:#fdcd64 !important;
+}

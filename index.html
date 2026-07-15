@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rayji Beltran</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Tiny5&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="desktop">
+        
+    <div class="desktop-icons">
+
+        <div class="icon" onclick="openWindow('about')">
+            <img src="images/mini-me.png.png">
+            <span>About</span>
+        </div>
+
+        <div class="icon" onclick="openWindow('projects')">
+            <img src="images/boba-cat.png.png">
+            <span>Projects</span>
+        </div>
+
+        <div class="icon" onclick="openWindow('resume')">
+            <img src="images/resume.png.png">
+            <span>Resume</span>
+        </div>
+
+        <div class="icon" onclick="openWindow('contact')">
+            <img src="images/contact.png.png">
+            <span>Contact</span>
+        </div>
+
+
+    </div>
+
+    <div class="window-area">
+
+
+        
+<!-- HOME -->
+
+        <div id="home" class="window">
+
+            <div class="window-header">
+                home.exe
+            </div>
+
+
+            <div class="window-body">
+
+                <img src="images/pfp.jpeg" class="profile">
+
+                <h1>Hi, I'm Rayji !</h1>
+                <p>Electrical Engineering Student</p>
+                <p>Cybersecurity Enthusiast</p>
+            </div>
+        </div>
+
+<!-- ABOUT -->
+    
+        <div id="about" class="window hidden">
+
+            <div class="window-header">
+                <div class="window-controls">
+                    <span class="circle red"
+                        onclick="goHome()"></span>
+                    <span class="circle yellow"></span>
+                    <span class="circle green"></span>
+                </div>
+                about.txt
+            </div>
+
+            <div class="window-body">
+                <h2>About Me</h2>
+                <p> Electrical Engineering student with a strong interest in Cybersecurity,
+                    technology, and software development. A passionate learner who thrives in
+                    solving complex problems and is always eager to take on new challenges.
+                </p>
+            </div>
+        </div>
+    
+
+<!-- PROJECTS -->
+    
+        <div id="projects" class="window hidden">
+
+            <div class="window-header">
+                <div class="window-controls">
+                    <span class="circle red"
+                        onclick="goHome()"></span>
+                    <span class="circle yellow"></span>
+                    <span class="circle green"></span>
+                </div>
+                projects.exe
+            </div>
+                
+            <div class="window-body">
+                <h2>Web-Based Photo Booth</h2>
+                <p>
+                    Developed a web-based photo booth application using HTML, CSS, and JavaScript.
+                    The application allows users to capture photos using their webcam, apply fun filters,
+                    and save or share their pictures. This project demonstrates my skills in front-end
+                    development and user experience design.
+                </p>
+            </div>
+        </div>
+<!-- RESUME -->
+        <div id="resume" class="window hidden">
+            <div class="window-header">
+                <div class="window-controls">
+                    <span class="circle red"
+                        onclick="goHome()"></span>
+                    <span class="circle yellow"></span>
+                    <span class="circle green"></span>
+                </div>
+                resume.pdf
+            </div>
+            <div class="window-body">
+                <a href="resume.pdf" target="_blank" class="resume-link">
+                    View Resume
+                </a>
+            </div>
+        </div>
+<!-- CONTACT -->
+        <div id="contact" class="window hidden">
+            <div class="window-header">
+                <div class="window-controls">
+                    <span class="circle red"
+                        onclick="goHome()"></span>
+                    <span class="circle yellow"></span>
+                    <span class="circle green"></span>
+                </div>
+                contact.txt
+            </div>
+            <div class="window-body">
+                <p>Email: rayjib10@gmail.com</p>
+                <p>LinkedIn: <a href="https://www.linkedin.com/in/rayji-beltran/" target="_blank">https://www.linkedin.com/in/rayji-beltran/</a></p>
+                <p>GitHub: <a href="https://github.com/rayjibeltran" target="_blank">https://github.com/rayjibeltran</a></p>
+            </div>
+        </div>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
